@@ -1,0 +1,15 @@
+<suite name = "Paresh Playwright">
+<test name = "Tests">
+<classes>
+<class name = "Testcases.FirstStructuralTest"></class>
+</classes>
+
+</test>
+
+<test name = "LoginTest">
+<classes>
+<class name = "Testcases.LoginTest"></class>
+</classes>
+
+</test>
+</suite>
